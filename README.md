@@ -35,7 +35,7 @@
 如需运行项目校验，可在装有 Python 3 和 PyYAML 的环境中使用 Skill 创建器自带的 `quick_validate.py`（仅校验用，正常使用本 Skill 不需要）：
 
 ```bash
-python3 quick_validate.py /path/to/skills/make-knowledge-cards --new
+python3 quick_validate.py /path/to/skills/make-knowledge-cards
 ```
 
 ## 4. 使用方法
